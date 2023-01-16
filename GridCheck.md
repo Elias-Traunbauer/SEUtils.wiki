@@ -1,4 +1,4 @@
-# GridCheck
+# Check the grid of a block
 
 SEUtils provides you with a function that checks if the given block is in the grid of the running programmable block.
 
