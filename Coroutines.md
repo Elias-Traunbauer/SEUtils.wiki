@@ -1,4 +1,4 @@
-# Coroutines
+# Coroutines with SEUtils
 
 Coroutines enable you to wait for conditions, time and the next update.
 Lets say you want to extend a piston and when it is fully extended, you want to retract it.
