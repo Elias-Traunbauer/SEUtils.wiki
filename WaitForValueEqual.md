@@ -9,7 +9,8 @@ public class WaitForValueEqual<T> : WaitForConditionMet, ICoroutineInfo, ICondit
 
 Constructor:
 ```c#
-public WaitForValueEqual(Func<T> action, T value, int timeoutMilliseconds = -1, int checkIntervalMilliseconds = -1) : base(() => { return action().Equals(value); }, timeoutMilliseconds, checkIntervalMilliseconds)
+public WaitForValueEqual(Func<T> action, T value, int timeoutMilliseconds = -1, int checkIntervalMilliseconds = -1)
+ : base(() => { return action().Equals(value); }, timeoutMilliseconds, checkIntervalMilliseconds)
 {
 
 }
