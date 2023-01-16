@@ -4,8 +4,11 @@ Here you can find all the things you can do with SEUtils.
 
 ## Features
 
-* InvokeTime
-  
+**InvokeTime Method**
+```
+InvokeTime(Action code, int milliseconds)
+```
+
 
 SEUtils has two methods to invoke code:
 `InvokeNextUpdate` and `InvokeTime`
