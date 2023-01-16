@@ -1,6 +1,4 @@
-```c#
 public class WaitForValueEqual<T> : [WaitForConditionMet](WaitForConditionMet), [ICoroutineInfo](ICoroutineInfo), [IConditionChecker](IConditionChecker) where T : IComparable
-```
 
 Constructor:
 ```c#
