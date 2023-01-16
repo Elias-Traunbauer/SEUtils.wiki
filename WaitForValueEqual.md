@@ -4,10 +4,6 @@ public class WaitForValueEqual<T> : WaitForConditionMet, ICoroutineInfo, ICondit
 ## Summary
 Yield return in coroutines to wait until the value, that is returned by a Func that you provide, is equal to another value
 
-## Inherits
-- [WaitForConditionMet](WaitForConditionMet)
-- [ICoroutineInfo](ICoroutineInfo)
-- [IConditionChecker](IConditionChecker)
 
 ## Constructor:
 ```c#
@@ -17,3 +13,8 @@ public WaitForValueEqual(Func<T> action, T value, int timeoutMilliseconds = -1, 
 
 }
 ```
+
+## Inherits
+- [WaitForConditionMet](WaitForConditionMet)
+- [ICoroutineInfo](ICoroutineInfo)
+- [IConditionChecker](IConditionChecker)
