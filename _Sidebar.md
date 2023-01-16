@@ -10,4 +10,10 @@
 + Methods
   - [Setup](SEUtils.Setup)
   - [RuntimeUpdate](SEUtils.RuntimeUpdate)
+  - [StartCoroutine](SEUtils.StartCoroutine)
+  - [StopCoroutine](SEUtils.StopCoroutine)
+  - [IsInGrid](SEUtils.IsInGrid)
+  - [InvokeNextUpdate](SEUtils.InvokeNextUpdate)
+  - [InvokeTime](SEUtils.InvokeTime)
 + Properties
++ Classes
