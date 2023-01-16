@@ -2,7 +2,7 @@
 
 Here you can find all the things you can do with SEUtils.
 
-### [Setup](wiki/Setup)
+### [Getting started](wiki/Setup)
 
 ## Features
 
