@@ -1,4 +1,11 @@
-public class WaitForValueEqual<T> : [WaitForConditionMet](WaitForConditionMet), [ICoroutineInfo](ICoroutineInfo), [IConditionChecker](IConditionChecker) where T : IComparable
+```c#
+public class WaitForValueEqual<T> : WaitForConditionMet, ICoroutineInfo, IConditionChecker where T : IComparable
+```
+
+## Inherits
+- [WaitForConditionMet](WaitForConditionMet)
+- [ICoroutineInfo](ICoroutineInfo)
+- [IConditionChecker](IConditionChecker)
 
 Constructor:
 ```c#
