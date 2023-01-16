@@ -6,6 +6,7 @@
 - [Invoking](Invoke)
 - [Grid Checking](GridCheck)
 
-### Methods
-- [Setup]()
-- [RuntimeUpdate]()
+### Code reference
++ Methods
+ - [Setup]()
+ - [RuntimeUpdate]()
