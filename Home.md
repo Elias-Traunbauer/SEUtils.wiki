@@ -8,5 +8,5 @@ Here you can find all the things you can do with SEUtils.
 
 ### [Invoke](wiki/Invoke)
 ### [Coroutines](wiki/Coroutines)
-### [Grid Check](GridCheck)
+### [Grid Check](wiki/GridCheck)
 
