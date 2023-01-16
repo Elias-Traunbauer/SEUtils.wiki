@@ -1,1 +1,24 @@
 # Coroutines
+
+Coroutines enable you to wait for conditions, time and the next update.
+Lets say you want to extend a piston and when it is fully extended, you want to retract it.
+This can be easily done with coroutines: <br>
+```c#
+IEnumerator<ICoroutineInfo> PistonTest()
+{
+    IMyPistonBase piston = GridTerminalSystem.GetBlockWithName("Piston") as IMyPistonBase;
+
+    piston.Velocity = piston.MaxVelocity;
+
+    yield return new WaitForConditionMet(() => piston.CurrentPosition == piston.MaxLimit);
+    yield return new WaitForMilliseconds(1000);
+
+    piston.Velocity = piston.MaxVelocity;
+}
+```
+The code above defines a coroutine.
+In order to execute this code you need to call
+```c#
+SEUtils.StartCoroutine(PistonTest());
+```
+Now, the piston should extend, then after one second, it should retract. 
