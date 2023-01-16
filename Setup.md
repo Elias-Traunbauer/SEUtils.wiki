@@ -5,3 +5,4 @@
 * **Add** a **reference** to the **cloned project** (Add reference.../Shared Projects)
 * Add this code at the beginning of your Scripts constructor `SEUtils.Setup(this);`
 * Add this code at the beginning of your main method `SEUtils.RuntimeUpdate(argument, updateSource);`
+* Now the setup is completed. You can continue by creating your first [Coroutine](Coroutines)
