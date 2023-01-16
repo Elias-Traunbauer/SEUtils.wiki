@@ -1,5 +1,6 @@
 ### Home
 - [Getting started](Setup)
+- [Requirements](Requirements)
 
 ### Features
 - [Coroutines](Coroutines)
