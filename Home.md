@@ -4,5 +4,5 @@ Here you can find all the things you can do with SEUtils.
 
 ## Features
 
-### [Invoke](Invoke)
+### [Invoke](wiki/Invoke)
 
