@@ -5,7 +5,7 @@ Here you can find all the things you can do with SEUtils.
 ## Features
 
 **InvokeTime Method**
-```
+```c#
 InvokeTime(Action code, int milliseconds)
 ```
 
