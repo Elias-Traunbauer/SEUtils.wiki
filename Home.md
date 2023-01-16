@@ -10,6 +10,7 @@ InvokeTime(Action code, int milliseconds)
 ```
 Executes the code after the specified milliseconds passed.
 
+---
 
 **InvokeNextUpdate Method**
 ```c#
