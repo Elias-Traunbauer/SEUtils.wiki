@@ -10,7 +10,7 @@ InvokeTime(Action code, int milliseconds)
 ```
 Executes the code after the specified milliseconds passed. <br>
 Example: <br>
-![image](https://user-images.githubusercontent.com/59607758/212621310-08bbdb45-2cce-41c4-87ab-dfe26ac819a4.png)
+![image](https://user-images.githubusercontent.com/59607758/212621386-143e7147-949b-4326-bd2c-eb9310d13958.png)
 
 ---
 
