@@ -1,4 +1,4 @@
-# Setup
+# Installation
 
 * **Clone** this **repository** onto your computer.
 * In your **ingame script project**, you need to **add** the **cloned project** to **your solution**. (Add/Existing project...)
