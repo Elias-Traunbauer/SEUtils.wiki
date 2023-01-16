@@ -4,7 +4,8 @@ Here you can find all the things you can do with SEUtils.
 
 ## Features
 
-* Invoke <br>
+* InvokeTime
+  
 
 SEUtils has two methods to invoke code:
 `InvokeNextUpdate` and `InvokeTime`
