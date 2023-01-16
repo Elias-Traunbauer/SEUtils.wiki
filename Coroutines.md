@@ -22,3 +22,10 @@ In order to execute this code you need to call
 SEUtils.StartCoroutine(PistonTest());
 ```
 Now, the piston should extend, then after one second, it should retract. 
+
+## Stopping coroutines
+
+```c#
+StopCoroutine(int coroutineId)
+```
+The `StartCoroutine` method returns an id that you can use to stop that coroutine.
