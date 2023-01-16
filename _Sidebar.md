@@ -19,6 +19,6 @@
   - [CurrentProgrammableBlock](SEUtils.CurrentProgrammableBlock)
   - [CurrentCubeGrid](SEUtils.CurrentCubeGrid)
 + Interfaces
-  - [ICoroutineInfo](interface ICoroutineInfo)
+  - [ICoroutineInfo](ICoroutineInfo)
 + Classes
-  - [WaitForNextTick](class WaitForNextTick)
+  - [WaitForNextTick](WaitForNextTick)
