@@ -22,3 +22,6 @@
   - [ICoroutineInfo](ICoroutineInfo)
 + Classes
   - [WaitForNextTick](WaitForNextTick)
+  - [WaitForMilliseconds](WaitForMilliseconds)
+  - [WaitForConditionMet](WaitForConditionMet)
+  - [WaitForValueEqual](WaitForValueEqual)
