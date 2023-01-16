@@ -28,7 +28,7 @@ Now, the piston should extend, then after one second, it should retract.
 All the available ways to "delay" a coroutine include:
 ![image](https://user-images.githubusercontent.com/59607758/212627910-12fc48b6-569b-4880-a92d-34c12cc10fa1.png)
 
-`WaitForConditionMet` and `WaitForValueEqual` have two optional parameters which are used to define a timeout and a checkInterval (the delay between the checks if the condition is true)
+`WaitForConditionMet` and `WaitForValueEqual` have two optional parameters which are used to define a timeout (if the timeout time is reached the coroutine continues) and the checkInterval (the delay between the checks if the condition is true)
 
 ## Stopping coroutines
 
