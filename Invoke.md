@@ -2,7 +2,7 @@
 
 **InvokeTime Method**
 ```c#
-InvokeTime(Action code, int milliseconds)
+Invoke(Action code, int milliseconds)
 ```
 Executes the code after the specified milliseconds passed. <br>
 Example: <br>
@@ -14,7 +14,7 @@ SEUtils.Invoke(() => { Echo("This is a test"); }, 1000);
 
 **InvokeNextTick Method**
 ```c#
-InvokeTime(Action code)
+InvokeNextTick(Action code)
 ```
 Executes the code in the next runtime update. <br>
 Example: <br>
