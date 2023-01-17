@@ -1,5 +1,5 @@
 ```c#
-public static int StartCoroutine(IEnumerator<ICoroutineInfo> enumerator)
+public static int StartCoroutine(IEnumerator enumerator)
 ```
 
 ## Summary
