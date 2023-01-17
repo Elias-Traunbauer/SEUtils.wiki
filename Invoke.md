@@ -12,7 +12,7 @@ SEUtils.Invoke(() => { Echo("This is a test"); }, 1000);
 
 ---
 
-**InvokeNextUpdate Method**
+**InvokeNextTick Method**
 ```c#
 InvokeTime(Action code)
 ```
