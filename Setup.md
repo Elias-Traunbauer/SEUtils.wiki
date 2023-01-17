@@ -6,9 +6,6 @@
 * Add this code at the beginning of your Scripts constructor `SEUtils.Setup(this);`
 * Add this code to your main method
 ```c#
-if (SEUtils.RuntimeUpdate(argument, updateSource))
-{
-   // your script code
-}
+if (!SEUtils.RuntimeUpdate(argument, updateSource)) return;
 ```
 ### Now the setup is completed. You can continue by creating your first [Coroutine](Coroutines)
