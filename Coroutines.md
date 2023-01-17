@@ -4,7 +4,7 @@ Coroutines enable you to wait for conditions, time and the next update.
 Lets say you want to extend a piston and when it is fully extended, you want to retract it.
 This can be easily done with coroutines: <br>
 ```c#
-IEnumerator<ICoroutineInfo> PistonTest()
+IEnumerator PistonTest()
 {
     IMyPistonBase piston = GridTerminalSystem.GetBlockWithName("Piston") as IMyPistonBase;
 
