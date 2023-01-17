@@ -1,4 +1,4 @@
-# SEUtils
+# Code reference
 
 <table>
 <tbody>
@@ -11,7 +11,7 @@
 <td><a href="#waitfornexttick">WaitForNextTick</a></td>
 </tr>
 <tr>
-<td><a href="#waitforvalueequal">WaitForValueEqual</a></td>
+<td><a href="#waitforvalueequal\`1">WaitForValueEqual\`1</a></td>
 </tr>
 </tbody>
 </table>
@@ -132,7 +132,7 @@ Waits for the given milliseconds to pass
 Waits for the next game tick and continues the coroutine
 
 
-## WaitForValueEqual
+## WaitForValueEqual\`1
 
 Waits for the returned value of a Func and another value to be equal
 
@@ -146,7 +146,7 @@ Waits for the returned value of a Func and another value to be equal
 
 | Name | Description |
 | ---- | ----------- |
-| action | *System.Func`T*<br>Action that returns the value to compare |
-| value | *T*<br>Value to compare to |
+| action | *System.Func{\`0}*<br>Action that returns the value to compare |
+| value | *\`0*<br>Value to compare to |
 | timeoutMilliseconds | *System.Int32*<br>Timeout; -1 for none. Coroutine continues after timeout has passed |
 | checkIntervalMilliseconds | *System.Int32*<br>Delay to wait between the condition checks; -1 for none |
