@@ -20,7 +20,6 @@
   - [CurrentProgrammableBlock](SEUtils.CurrentProgrammableBlock)
   - [CurrentCubeGrid](SEUtils.CurrentCubeGrid)
 + Interfaces
-  - [ICoroutineInfo](ICoroutineInfo)
   - [IConditionChecker](IConditionChecker)
 + Classes
   - [WaitForNextTick](WaitForNextTick)
