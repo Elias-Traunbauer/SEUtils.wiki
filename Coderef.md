@@ -146,7 +146,7 @@ Waits for the returned value of a Func and another value to be equal
 
 | Name | Description |
 | ---- | ----------- |
-| action | *System.Func{\`0}*<br>Action that returns the value to compare |
-| value | *\`0*<br>Value to compare to |
+| action | *System.Func<T>*<br>Action that returns the value to compare |
+| value | *T*<br>Value to compare to |
 | timeoutMilliseconds | *System.Int32*<br>Timeout; -1 for none. Coroutine continues after timeout has passed |
 | checkIntervalMilliseconds | *System.Int32*<br>Delay to wait between the condition checks; -1 for none |
