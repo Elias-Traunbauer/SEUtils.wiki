@@ -7,7 +7,7 @@
 - [Invoking](Invoke)
 - [Grid Checking](GridCheck)
 
-### [Code reference](Coderef)
+### [Code reference](wiki/Coderef)
 + Methods
   - [Setup](SEUtils.Setup)
   - [RuntimeUpdate](SEUtils.RuntimeUpdate)
