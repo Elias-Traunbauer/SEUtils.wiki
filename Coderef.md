@@ -11,7 +11,7 @@
 <td><a href="#waitfornexttick">WaitForNextTick</a></td>
 </tr>
 <tr>
-<td><a href="#waitforvalueequal\`1">WaitForValueEqual\`1</a></td>
+<td><a href="#waitforvalueequal">WaitForValueEqual\`1</a></td>
 </tr>
 </tbody>
 </table>
@@ -132,7 +132,7 @@ Waits for the given milliseconds to pass
 Waits for the next game tick and continues the coroutine
 
 
-## WaitForValueEqual\`1
+## WaitForValueEqual
 
 Waits for the returned value of a Func and another value to be equal
 
