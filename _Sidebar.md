@@ -6,8 +6,9 @@
 - [Coroutines](Coroutines)
 - [Invoking](Invoke)
 - [Grid Checking](GridCheck)
+- [Code-reference](Coderef)
 
-### - [Code-reference](Coderef)
+### Code-reference
 + Methods
   - [Setup](SEUtils.Setup)
   - [RuntimeUpdate](SEUtils.RuntimeUpdate)
