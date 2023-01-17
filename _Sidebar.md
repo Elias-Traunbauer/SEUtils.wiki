@@ -14,8 +14,8 @@
   - [StartCoroutine](SEUtils.StartCoroutine)
   - [StopCoroutine](SEUtils.StopCoroutine)
   - [IsInGrid](SEUtils.IsInGrid)
-  - [InvokeNextUpdate](SEUtils.InvokeNextUpdate)
-  - [InvokeTime](SEUtils.InvokeTime)
+  - [InvokeNextTick](SEUtils.InvokeNextTick)
+  - [Invoke](SEUtils.Invoke)
 + Properties
   - [CurrentProgrammableBlock](SEUtils.CurrentProgrammableBlock)
   - [CurrentCubeGrid](SEUtils.CurrentCubeGrid)
