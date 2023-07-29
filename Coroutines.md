@@ -13,7 +13,7 @@ IEnumerator PistonTest()
     yield return new WaitForConditionMet(() => piston.CurrentPosition == piston.MaxLimit);
     yield return new WaitForMilliseconds(1000);
 
-    piston.Velocity = piston.MaxVelocity;
+    piston.Velocity = -piston.MaxVelocity;
 }
 ```
 The code above defines a coroutine.
